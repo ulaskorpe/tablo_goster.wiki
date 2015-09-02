@@ -1,0 +1,1 @@
+this class is a whole crud events for all tables in a prefered database 
